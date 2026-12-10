@@ -466,4 +466,4 @@ public class SQLite3 {
     $stream.Write($responseBytes, 0, $responseBytes.Length)
     $stream.Flush()
 }
-$client.Close(
+$client.Close()
